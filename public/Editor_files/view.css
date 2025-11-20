@@ -1,0 +1,253 @@
+﻿
+.annotationLayer .buttonWidgetAnnotation.checkBox input,
+.annotationLayer .buttonWidgetAnnotation.radioButton input {
+    margin-top: -1px !important;
+    width: 11px !important;
+    height: 11px !important;
+}
+
+.modal .progress {
+    margin: 20px 15px 20px 15px;
+}
+
+@media only screen and (max-width: 600px) {
+    .propertiesToolbarRibbon #changeText {
+        padding-top: 0px !important;
+        font-size: xx-small !important;
+    }
+
+    #onboarding {
+        display: none;
+    }
+
+    #show-tutorial-button {
+        display: none;
+    }
+
+    #errorForRecipientFeilds {
+        margin-left: 45px !important;
+        font-size: 12px !important;
+    }
+}
+
+section {
+    padding: 0px !important;
+}
+
+    section.edit-section #document-area-b {
+        background: #404859;
+        height: 100%;
+    }
+
+        section.edit-section #document-area-b .document-wrapper.editing-area {
+            width: 100%;
+            height: 100vh;
+        }
+
+@media (max-width: 992px) {
+    section.edit-section #document-area-b .document-wrapper.conversion-icons-wrapper {
+        height: auto !important;
+        float: left;
+    }
+}
+
+section.edit-section #document-area-b .document-wrapper img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*<!-[if IE]>*/
+.openRightSidebarContainerBtn.EngLanguage::after {
+    /*content: "More Tools";
+    white-space: nowrap;
+    position: relative;
+    font-size: 12px;
+    display: block;
+    transform: rotate(-90deg);*/
+    display: none;
+}
+.openRightSidebarContainerBtn span {
+    /*content: "More Tools";*/
+    transform: rotate(-90deg);
+    transform-origin: bottom left;
+    font-size: 12px;
+    position: absolute;
+    left: 35px;
+    right: 0;
+    top: 150px;
+    bottom: 0;
+    width: 180px;
+    height: 30px;
+    padding: 0;
+    color:white;
+    letter-spacing: 1px
+}
+
+
+/*<![endif]-->*/
+
+.olark-launch-button {
+    bottom: 40px !important;
+    right: 26px !important;
+}
+
+.dropDownButton-content.signature {
+    background-image: none;
+    background-color: white !important;
+}
+
+.dropDownButton-content.signature a span {
+       color: #333 !important;
+}
+
+.dropDownButton-content.signature li:hover {
+        background-color: #0000001f !important;
+ }
+
+#signature-pad .annotation-form-save {
+    color: white !important;
+}
+
+#arrangerModal .modal-header.inModalToolbar {
+    justify-content: left;
+    direction: ltr;
+}
+
+.modal.show .modal-dialog,
+.modal.fade .modal-dialog {
+    transform: translate(0, -50%);
+}
+
+#faqs .panel-group a {
+    text-decoration: none;
+}
+    #faqs .panel-group a:hover {
+        text-decoration: underline;
+    }
+    a.tab-pane{
+        text-decoration: none;
+    }
+.toolbar #toolbarContainer #toolbarAnnotations #toolbarViewerRight #ConvertContinue {
+    padding-bottom: 12px !important;
+    padding-top: 12px !important;
+}
+#loader-modal .modal-fullscreen {
+    transform: none;
+    width: 100% !important;
+}
+#loader-modal.modal:before {
+    margin-right: -6px;
+}
+a.theme_btn.getStartedBtn {
+    text-decoration: none;
+}
+@media (max-width: 767px) {
+    #fc_frame.fc-widget-small {
+        display: none;
+    }
+}
+@media (max-width: 767px) {
+    #changeText {
+        display: none;
+    }
+}
+
+.ui-icon,
+.ui-widget-content .ui-icon {
+    background-image: url("https://static-bw.worksimpli.io/userdocument/images/ui-icons_444444_256x240.png");
+}
+
+#cong-modal.modal {
+    z-index: 99999;
+}
+
+@media (max-width: 767px) {
+    .signsimpli-popup .row-eq-height.content-middle img {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) {
+    #send-as-an-attachment .input-group label {
+        text-align: right;
+        padding-top: 7px;
+        margin-left: -26px;
+    }
+}
+
+@media (min-width: 768px) {
+    #send-as-an-attachment .input-group input,
+    #send-as-an-attachment .input-group textarea {
+        margin-left: 12px;
+    }
+}
+
+.popup-content .btn.btn-light.btn-email, .popup-content .btn.btn-light.btn-download {
+    min-width: 100%;
+    padding: 10px 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.glyphicon-envelope:before {
+    content: "✉";
+}
+.glyphicon-download-alt:before {
+    content: "";
+}
+i.glyphicon.glyphicon-envelope {
+    position: relative;
+    top: 1px;
+    display: inline-block;
+    font-family: 'Glyphicons Halflings';
+    font-style: normal;
+    font-weight: normal;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+#drop-d-modal #sortable2 .ui-icon-closethick {
+    position: absolute;
+    right: 0;
+    margin: 2px;
+    top: 0px;
+}
+#drop-d-modal .ui-icon-arrowthick-2-n-s {
+    width: 16px;
+    height: 16px;
+    top: 2px;
+}
+
+#faq-section .div3 a {
+    text-decoration: none;
+}
+/*#footer .text-center a {
+    text-decoration: none !important;
+}
+#footer #text-center a:hover {
+    text-decoration: underline;
+}*/
+/*-ui-fix-*/
+#next::before, #previous::before {
+    mask-image:none;
+}
+@media screen and (min-width: 768px) {
+    #sidebarContainer {
+        margin-top: 64px;
+    }
+}
+.pdfViewer .page {
+    border: 1px solid rgb(125, 125, 125);
+}
+.horizontalToolbarSeparator {
+    border: none;
+    margin: 0px;
+    background: rgba(0, 0, 0, 0.5);
+    height:1px;
+}
+#add-image-modal .uploadImage-draganddrop {
+    background-image: url("https://static-qa.worksimpli.io/cdn/userdocument/web/images/ddrop.png");
+}
+
+.canvasWrapper input.formComboBox {
+    background-image: url("https://static-qa.worksimpli.io/cdn/userdocument/images/combo_box_b.svg") !important;
+}
